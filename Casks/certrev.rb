@@ -1,6 +1,6 @@
 cask "certrev" do
-  version "1.1.0"
-  sha256 "5881b6549b621d8ac5e80de7edd70027426ca99617ec652a65be9c3e32d86bae"
+  version "1.1.1"
+  sha256 "7fd1db5e65d7be711e55aedc2db63073c43dbf916f47e16fb4f0a6ad0ebf7f2e"
 
   url "https://github.com/cloudguyus/MacOSCertRev/releases/download/v#{version}/CertRev-#{version}.zip"
   name "CertRev"
