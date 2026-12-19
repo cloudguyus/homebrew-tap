@@ -1,12 +1,12 @@
 # Homebrew tap
 
-## CertRev
+## CertScribe
 
 ```
-brew install --cask cloudguyus/tap/certrev
+brew install --cask cloudguyus/tap/certscribe
 ```
 
-The app source and releases are at https://github.com/cloudguyus/MacOSCertRev.
+The app source and releases are at https://github.com/cloudguyus/CertScribe.
 
 ## Slurp & Burp
 
