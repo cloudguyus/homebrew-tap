@@ -1,6 +1,6 @@
 cask "certscribe" do
-  version "1.1.1"
-  sha256 "7fd1db5e65d7be711e55aedc2db63073c43dbf916f47e16fb4f0a6ad0ebf7f2e"
+  version "1.2.0"
+  sha256 "e694702a696b67672ca512a72a651a7cdf9b447d8bf7efe6f7f2ef69e5323a9c"
 
   url "https://github.com/cloudguyus/CertScribe/releases/download/v#{version}/CertScribe-#{version}.zip"
   name "CertScribe"
